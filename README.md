@@ -1,4 +1,4 @@
-# nbpgames.in
+# nbpgames.com
 
 Drivable 3D island for the NBP Games channel (three.js, no build step).
 
