@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>NBP Games — Drive into GTA 6 Hindi Gameplay</title>
+<meta name="description" content="NBP Games: GTA 6 Hindi gameplay, full story walkthrough with facecam and Hinglish commentary. Drive around the NBP Games island to find the latest episodes.">
+<meta name="theme-color" content="#1a0b3d">
+<link rel="canonical" href="https://nbpgames.in/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nbpgames.in/">
+<meta property="og:title" content="NBP Games — GTA 6 Hindi Gameplay">
+<meta property="og:description" content="Drive around the NBP Games island: new GTA 6 Hindi gameplay episodes every day.">
+<meta property="og:image" content="https://nbpgames.in/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@nbpgames">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="world" aria-label="3D island you can drive around"></canvas>
+
+<!-- Intro -->
+<div id="intro">
+  <div class="intro-card">
+    <img src="assets/logo.png" alt="NBP Games logo" width="128" height="128">
+    <h1>NBP Games</h1>
+    <p class="tag">GTA 6 Hindi Gameplay · Drive the island</p>
+    <button id="start" disabled>Loading…</button>
+    <button id="skip" class="ghost">Just show me the links</button>
+    <p class="keys"><kbd>W A S D</kbd> / arrows drive · <kbd>Space</kbd> drift · <kbd>Enter</kbd> open · <kbd>R</kbd> reset · <kbd>H</kbd> horn</p>
+  </div>
+</div>
+
+<!-- HUD -->
+<header id="hud-top">
+  <a class="brand" href="#" id="brand"><img src="assets/logo.png" alt=""><span>NBP Games</span></a>
+  <div class="hud-btns">
+    <button id="btn-sound" title="Sound (M)">🔊</button>
+    <button id="btn-classic" title="Classic view">☰ Links</button>
+  </div>
+</header>
+<canvas id="minimap" width="160" height="160" aria-hidden="true"></canvas>
+<div id="speed"><b>0</b> km/h</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div id="card" hidden>
+  <div class="card-kicker" id="card-kicker"></div>
+  <div class="card-title" id="card-title"></div>
+  <a id="card-go" target="_blank" rel="noopener">Open <span class="hint">Enter ↵</span></a>
+</div>
+
+<!-- Touch controls -->
+<div id="touch" hidden>
+  <div class="pad-l"><button data-k="left">◀</button><button data-k="right">▶</button></div>
+  <div class="pad-r"><button data-k="brake" class="small">DRIFT</button><button data-k="back">▼</button><button data-k="fwd">▲</button></div>
+</div>
+
+<!-- Classic view: real links, also what search engines read -->
+<section id="classic" hidden>
+  <div class="classic-inner">
+    <button id="classic-close" class="close" aria-label="Close">✕</button>
+    <h2>NBP Games</h2>
+    <p>GTA 6 Hindi gameplay — full story walkthrough on PS5 with facecam and Hinglish commentary. New episode every day at 6 PM IST.</p>
+    <p class="cta"><a class="btn red" id="c-sub" target="_blank" rel="noopener">Subscribe on YouTube</a> <a class="btn" id="c-playlist" target="_blank" rel="noopener">Full walkthrough playlist</a></p>
+    <h3>Latest episodes</h3>
+    <ul id="c-eps" class="eps"></ul>
+    <h3>Follow</h3>
+    <ul id="c-socials" class="socials"></ul>
+  </div>
+</section>
+
+<noscript><p style="color:#fff;padding:2rem">NBP Games — GTA 6 Hindi gameplay. <a href="https://www.youtube.com/@nbpgames" style="color:#ff5fa2">YouTube @nbpgames</a></p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
